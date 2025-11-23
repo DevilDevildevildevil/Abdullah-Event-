@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Abdullah Events | Wedding & Event Styling</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #faf7f3;
+      color: #423629;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(250, 247, 243, 0.96);
+      border-bottom: 1px solid #e5dacb;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 0.8rem 0; }
+    .logo { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.9rem; }
+    .nav-links { display: flex; gap: 1.2rem; font-size: 0.9rem; }
+    .hero { padding: 4rem 1.5rem 3rem; background: #fdfaf6; }
+    .hero-inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
+    .hero-title { font-size: 2.2rem; margin-bottom: 0.8rem; }
+    .hero-sub { font-size: 1rem; margin-bottom: 1.8rem; color: #786653; }
+    .btn-primary { border-radius: 999px; padding: 0.6rem 1.5rem; font-size: 0.9rem; background: #d2b38a; color: #2f2419; font-weight: 600; border: 1px solid #c8a67a; }
+    .hero-image { border-radius: 1.5rem; overflow: hidden; background: #f6eee4; border: 1px solid #e5d8c7; padding: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+    img { width: 100%; border-radius: 1rem; }
+    footer { text-align: center; padding: 1.5rem; background: #f3e6d6; color: #8c7a67; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Abdullah Events</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1 class="hero-title">Elegant setups for unforgettable moments.</h1>
+        <p class="hero-sub">Luxury tables, soft florals, and curated accessories for weddings, engagements, and VIP gatherings in Kuwait.</p>
+        <a href="https://wa.me/96500000000" class="btn-primary" target="_blank">احجز استشارة واتساب</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://raw.githubusercontent.com/yourusername/Abdullah-Event-/main/PHOTO-2025-11-19-20-21-20.jpg" alt="VIP Coffee Table Setup" />
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Abdullah Events · All rights reserved.
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
